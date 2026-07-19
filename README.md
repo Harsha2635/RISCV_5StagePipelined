@@ -1,1 +1,1 @@
-**RISC-V Processor with 5-Stage Pipelining**
+**RISC-V Processor with 5-Stage Pipelined**
